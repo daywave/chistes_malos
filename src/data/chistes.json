@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "chiste": "¿Qué le dijo un jaguar a otro? Jaguar you.",
+    "categoria": "animales"
+  },
+  {
+    "id": 2,
+    "chiste": "¿Qué hace una abeja en el gimnasio? ¡Zumba!",
+    "categoria": "animales"
+  },
+  {
+    "id": 3,
+    "chiste": "¿Cómo se dice pañuelo en japonés? Saka-moko.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 4,
+    "chiste": "¿Qué le dijo el semáforo al carro? No me mires, me estoy cambiando.",
+    "categoria": "objetos"
+  },
+  {
+    "id": 5,
+    "chiste": "¿Por qué el libro de matemáticas estaba triste? Porque tenía muchos problemas.",
+    "categoria": "escuela"
+  },
+  {
+    "id": 6,
+    "chiste": "¿Qué le dijo una iguana a su hermana gemela? Somos iguanitas.",
+    "categoria": "animales"
+  },
+  {
+    "id": 7,
+    "chiste": "¿Qué hace un pez en el agua? Nada.",
+    "categoria": "animales"
+  },
+  {
+    "id": 8,
+    "chiste": "¿Cómo se llama el campeón de buceo japonés? Tokofondo.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 9,
+    "chiste": "¿Qué le dijo un techo a otro techo? Techo de menos.",
+    "categoria": "objetos"
+  },
+  {
+    "id": 10,
+    "chiste": "¿Cuál es el colmo de un electricista? Que su esposa se llame Luz y sus hijos le sigan la corriente.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 11,
+    "chiste": "¿Qué le dijo el café al azúcar? Sin ti mi vida es amarga.",
+    "categoria": "comida"
+  },
+  {
+    "id": 12,
+    "chiste": "¿Por qué los pájaros no usan Facebook? Porque ya tienen Twitter.",
+    "categoria": "animales"
+  },
+  {
+    "id": 13,
+    "chiste": "¿Qué le dijo una pared a otra pared? Nos vemos en la esquina.",
+    "categoria": "objetos"
+  },
+  {
+    "id": 14,
+    "chiste": "¿Cómo se dice estornudo en japonés? Achís-moto.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 15,
+    "chiste": "¿Qué le dijo el 0 al 8? Bonito cinturón.",
+    "categoria": "numeros"
+  },
+  {
+    "id": 16,
+    "chiste": "Mamá, mamá, en la escuela me dicen despistado. — Niño, tú vives en la casa de enfrente.",
+    "categoria": "mama"
+  },
+  {
+    "id": 17,
+    "chiste": "¿Cuál es el animal más antiguo? La vaca, porque todavía está en blanco y negro.",
+    "categoria": "animales"
+  },
+  {
+    "id": 18,
+    "chiste": "¿Qué le dijo la luna al sol? ¡Tan grande y no te dejan salir de noche!",
+    "categoria": "astronomia"
+  },
+  {
+    "id": 19,
+    "chiste": "¿Por qué la escoba estaba contenta? Porque iba a barrer el piso con todos.",
+    "categoria": "objetos"
+  },
+  {
+    "id": 20,
+    "chiste": "¿Cuál es el colmo de un calvo? Tener ideas descabelladas.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 21,
+    "chiste": "¿Qué le dijo un pollito a otro? ¡Pio-neros!",
+    "categoria": "animales"
+  },
+  {
+    "id": 22,
+    "chiste": "Doctor, doctor, me siento como una baraja. Siéntese, ya le reparto.",
+    "categoria": "doctor"
+  },
+  {
+    "id": 23,
+    "chiste": "¿Por qué las focas del circo miran siempre hacia arriba? Porque ahí están los focos.",
+    "categoria": "animales"
+  },
+  {
+    "id": 24,
+    "chiste": "¿Qué le dijo el arroz al agua? Estamos en un buen caldo.",
+    "categoria": "comida"
+  },
+  {
+    "id": 25,
+    "chiste": "¿Cómo se despiden los químicos? Ácido un placer.",
+    "categoria": "ciencia"
+  },
+  {
+    "id": 26,
+    "chiste": "¿Cuál es el colmo de un jardinero? Que su novia se llame Rosa y lo deje plantado.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 27,
+    "chiste": "¿Qué le dijo una piedra a otra? Nada, las piedras no hablan.",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 28,
+    "chiste": "Pepito, ¿qué planeta va después de Marte? Miércoles.",
+    "categoria": "escuela"
+  },
+  {
+    "id": 29,
+    "chiste": "¿Por qué el tomate se puso rojo? Porque vio la ensalada desnuda.",
+    "categoria": "comida"
+  },
+  {
+    "id": 30,
+    "chiste": "¿Qué hace un perro con un taladro? Taladrando.",
+    "categoria": "animales"
+  },
+  {
+    "id": 31,
+    "chiste": "¿Qué le dijo un ojo al otro? Estamos tan cerca y no nos vemos.",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 32,
+    "chiste": "¿Cómo se llama el hermano de Hulk? Hulkano.",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 33,
+    "chiste": "¿Por qué los esqueletos no pelean entre sí? Porque no tienen agallas.",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 34,
+    "chiste": "¿Qué le dijo el huevo a la sartén? Me tienes frito.",
+    "categoria": "comida"
+  },
+  {
+    "id": 35,
+    "chiste": "¿Cuál es el colmo de un bombero? Que su esposa sea una vieja llama.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 36,
+    "chiste": "¿Cómo se dice cabello en chino? Pelukín.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 37,
+    "chiste": "¿Qué le dijo la cuchara al tenedor? Eres un sinvergüenza, siempre me estás pinchando.",
+    "categoria": "objetos"
+  },
+  {
+    "id": 38,
+    "chiste": "Mamá, mamá, ¿los cocodrilos vuelan? — No, hijo. — Pues papá dijo que se iba volando al aeropuerto a cazar un cocodrilo.",
+    "categoria": "mama"
+  },
+  {
+    "id": 39,
+    "chiste": "¿Cuál es el colmo de un panadero? Que su hijo sea un buen pan-dillero.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 40,
+    "chiste": "¿Qué le dijo la leche al café? ¡Sin mí no eres nada!",
+    "categoria": "comida"
+  },
+  {
+    "id": 41,
+    "chiste": "¿Cómo se dice suegra en chino? ¡No-la-quiero!",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 42,
+    "chiste": "¿Qué le dijo el vino al queso? Qué buena pareja hacemos.",
+    "categoria": "comida"
+  },
+  {
+    "id": 43,
+    "chiste": "Doctor, doctor, vengo a que me revise. — ¿De parte de quién?",
+    "categoria": "doctor"
+  },
+  {
+    "id": 44,
+    "chiste": "¿Cuál es el colmo de un astronauta? Quejarse de que no tiene espacio.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 45,
+    "chiste": "¿Qué le dijo un zapato al otro? ¡Qué vida tan apretada llevamos!",
+    "categoria": "objetos"
+  },
+  {
+    "id": 46,
+    "chiste": "¿Cómo se dice pelo sucio en chino? Chin-cham-pu.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 47,
+    "chiste": "¿Qué le dijo el Sol a la Tierra? Eres tan redonda que me tienes dando vueltas.",
+    "categoria": "astronomia"
+  },
+  {
+    "id": 48,
+    "chiste": "¿Por qué la gallina cruzó la calle? Para llegar al otro lado... obvio.",
+    "categoria": "animales"
+  },
+  {
+    "id": 49,
+    "chiste": "Mamá, mamá, en la escuela me llaman mentiroso. — Pero hijo, tú ni vas a la escuela.",
+    "categoria": "mama"
+  },
+  {
+    "id": 50,
+    "chiste": "¿Cuál es el colmo de un dentista? Que su esposa se llame Dolores de Muelas.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 51,
+    "chiste": "¿Qué le dijo un frijol a otro? ¿Qué onda, hermano?",
+    "categoria": "comida"
+  },
+  {
+    "id": 52,
+    "chiste": "¿Por qué el gato cayó del techo? Porque perdió el equilibrio. ¿Y el segundo? Porque iba pegado al primero.",
+    "categoria": "animales"
+  },
+  {
+    "id": 53,
+    "chiste": "¿Cómo se dice terremoto en japonés? ¡Tó-se-mueve!",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 54,
+    "chiste": "¿Cuál es el colmo de un sastre? Perder el hilo de la conversación.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 55,
+    "chiste": "¿Qué hace un átomo cuando está triste? Se descompone.",
+    "categoria": "ciencia"
+  },
+  {
+    "id": 56,
+    "chiste": "¿Qué le dijo la impresora al papel? No te muevas que te voy a imprimir.",
+    "categoria": "objetos"
+  },
+  {
+    "id": 57,
+    "chiste": "Doctor, no puedo dejar de cantar 'La Bamba'. — Eso se llama el síndrome de Tom Jones. — ¿Es común? — It's not unusual.",
+    "categoria": "doctor"
+  },
+  {
+    "id": 58,
+    "chiste": "¿Por qué la bicicleta no se puede parar sola? Porque está dos-cansada.",
+    "categoria": "objetos"
+  },
+  {
+    "id": 59,
+    "chiste": "¿Cuál es el océano más tranquilo? El Pacífico.",
+    "categoria": "escuela"
+  },
+  {
+    "id": 60,
+    "chiste": "¿Qué le dijo un cable a otro? Somos los intocables.",
+    "categoria": "objetos"
+  },
+  {
+    "id": 61,
+    "chiste": "¿Cómo se llama el pez más negativo? Pes-imista.",
+    "categoria": "animales"
+  },
+  {
+    "id": 62,
+    "chiste": "Mamá, mamá, ¿qué haces frente a la computadora con los ojos cerrados? — Nada, hijo, es que Windows me dijo que cerrara las pestañas.",
+    "categoria": "mama"
+  },
+  {
+    "id": 63,
+    "chiste": "¿Cuál es el colmo de un matemático? Tener problemas y no poder resolverlos.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 64,
+    "chiste": "¿Qué le dijo un árbol a otro? ¡Qué palo tan duro es la vida!",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 65,
+    "chiste": "¿Cómo se dice peluquero en árabe? ¡El-que-te-pela!",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 66,
+    "chiste": "¿Qué le dijo la nariz a los ojos? Entre ustedes algo huele mal.",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 67,
+    "chiste": "¿Cuál es el animal más viejo del mar? La ballena-tina.",
+    "categoria": "animales"
+  },
+  {
+    "id": 68,
+    "chiste": "Doctor, me duele todo. — ¿Todo? — Sí, si me toco la rodilla me duele, si me toco la cabeza me duele. — Ya sé qué tiene: el dedo roto.",
+    "categoria": "doctor"
+  },
+  {
+    "id": 69,
+    "chiste": "¿Qué estudian las hormigas? Becas, porque son muy pequeñas para ir a la universidad.",
+    "categoria": "animales"
+  },
+  {
+    "id": 70,
+    "chiste": "¿Por qué el niño tiró el reloj por la ventana? Porque quería ver cómo volaba el tiempo.",
+    "categoria": "escuela"
+  },
+  {
+    "id": 71,
+    "chiste": "¿Cuál es el colmo de un músico? Tener una nota mala en el examen.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 72,
+    "chiste": "¿Qué le dijo la silla a la mesa? ¡Ay, qué patas tan largas tienes!",
+    "categoria": "objetos"
+  },
+  {
+    "id": 73,
+    "chiste": "¿Cómo se dice competencia de autos en japonés? Taka-taka-taka.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 74,
+    "chiste": "¿Qué le dijo el agua al barco? Sube que te llevo.",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 75,
+    "chiste": "Mamá, mamá, ¡qué bonita estás hoy! — ¿Qué quieres, hijo? — Dinero.",
+    "categoria": "mama"
+  },
+  {
+    "id": 76,
+    "chiste": "¿Cuál es el colmo de un carpintero? Tener una mujer cómoda y un hijo taburete.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 77,
+    "chiste": "¿Cómo se llama la novia del hombre araña? ¡Mos-quita!",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 78,
+    "chiste": "¿Qué hace una vaca con los ojos cerrados? Leche concentrada.",
+    "categoria": "animales"
+  },
+  {
+    "id": 79,
+    "chiste": "¿Por qué el matemático confunde Halloween con Navidad? Porque Oct 31 = Dec 25.",
+    "categoria": "ciencia"
+  },
+  {
+    "id": 80,
+    "chiste": "¿Qué le dijo una pulga a otra? ¿Vamos a pie o esperamos al perro?",
+    "categoria": "animales"
+  },
+  {
+    "id": 81,
+    "chiste": "¿Cuál es el doctor más pobre? El doctor Amento.",
+    "categoria": "doctor"
+  },
+  {
+    "id": 82,
+    "chiste": "¿Cómo se dice tiburón en japonés? Toko-mordisco.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 83,
+    "chiste": "¿Qué le dijo el timbre a la puerta? Si no me tocas, no abro.",
+    "categoria": "objetos"
+  },
+  {
+    "id": 84,
+    "chiste": "¿Por qué Superman no tiene amigos? Porque va por la calle en calzoncillos.",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 85,
+    "chiste": "Mamá, mamá, ¿por qué papá está corriendo? — Cállate y sigue disparando.",
+    "categoria": "mama"
+  },
+  {
+    "id": 86,
+    "chiste": "¿Cuál es el colmo de un relojero? Que nunca tenga tiempo.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 87,
+    "chiste": "¿Qué le dijo la tierra a la lluvia? Si sigues así, vamos a terminar en el lodo.",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 88,
+    "chiste": "¿Cuántos programadores se necesitan para cambiar una bombilla? Ninguno, eso es problema de hardware.",
+    "categoria": "ciencia"
+  },
+  {
+    "id": 89,
+    "chiste": "¿Qué le dijo un mosquito a otro? ¡Te quiero un montón porque me la paso pensando en tu sangre!",
+    "categoria": "animales"
+  },
+  {
+    "id": 90,
+    "chiste": "¿Por qué los elefantes no usan computadora? Porque le tienen miedo al ratón.",
+    "categoria": "animales"
+  },
+  {
+    "id": 91,
+    "chiste": "Doctor, doctor, ¡todos me ignoran! — ¡Siguiente!",
+    "categoria": "doctor"
+  },
+  {
+    "id": 92,
+    "chiste": "¿Cómo se dice elevador en japonés? Subi-yama, baja-yama.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 93,
+    "chiste": "¿Cuál es el colmo de un peluquero? Quedarse sin pelo.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 94,
+    "chiste": "¿Qué le dijo la luna a la estrella? Tú brillas pero yo lleno.",
+    "categoria": "astronomia"
+  },
+  {
+    "id": 95,
+    "chiste": "¿Qué le dijo un plátano a una gelatina? Todavía no me muevo y tú ya estás temblando.",
+    "categoria": "comida"
+  },
+  {
+    "id": 96,
+    "chiste": "¿Cuál es la fruta más divertida? La naranja ja ja ja.",
+    "categoria": "comida"
+  },
+  {
+    "id": 97,
+    "chiste": "¿Qué le dijo un gusano a otro? Me voy a dar una vuelta a la manzana.",
+    "categoria": "animales"
+  },
+  {
+    "id": 98,
+    "chiste": "Mamá, mamá, ¿los zombis comen con la boca cerrada? — Claro que sí, cariño. — Entonces papá no es un zombi.",
+    "categoria": "mama"
+  },
+  {
+    "id": 99,
+    "chiste": "¿Cuál es el colmo de un abogado? Perder el juicio.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 100,
+    "chiste": "¿Qué le dijo una vela a otra vela? ¿Salimos esta noche?",
+    "categoria": "objetos"
+  },
+  {
+    "id": 101,
+    "chiste": "¿Cómo se dice calvo en japonés? Pokopelo.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 102,
+    "chiste": "¿Por qué los fantasmas no mienten? Porque se les ve todo.",
+    "categoria": "absurdo"
+  },
+  {
+    "id": 103,
+    "chiste": "¿Qué le dijo un lápiz a otro? Estás muy puntudo hoy.",
+    "categoria": "objetos"
+  },
+  {
+    "id": 104,
+    "chiste": "¿Cuál es el animal que es dos veces animal? El gato, porque es gato y araña.",
+    "categoria": "animales"
+  },
+  {
+    "id": 105,
+    "chiste": "¿Cómo organizan una fiesta los científicos? Planetan.",
+    "categoria": "ciencia"
+  },
+  {
+    "id": 106,
+    "chiste": "Doctor, me he roto el brazo en dos sitios. — Pues no vaya a esos sitios.",
+    "categoria": "doctor"
+  },
+  {
+    "id": 107,
+    "chiste": "¿Qué le dijo un diente a otro? Ponte la corona que viene el doctor.",
+    "categoria": "doctor"
+  },
+  {
+    "id": 108,
+    "chiste": "¿Por qué las matemáticas están tristes? Porque tienen demasiados problemas sin resolver.",
+    "categoria": "escuela"
+  },
+  {
+    "id": 109,
+    "chiste": "¿Cuál es el colmo de un zapatero? Que su hijo ande descalzo.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 110,
+    "chiste": "¿Qué le dijo una estrella a otra? Juntas hacemos buena constelación.",
+    "categoria": "astronomia"
+  },
+  {
+    "id": 111,
+    "chiste": "¿Cómo se dice 99 en chino? Cachi-cien.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 112,
+    "chiste": "Mamá, mamá, ¿qué es la amnesia? — ¿Qué, hijo? — No sé, ya se me olvidó.",
+    "categoria": "mama"
+  },
+  {
+    "id": 113,
+    "chiste": "¿Qué le dijo una galleta a otra? Me siento desmoronada.",
+    "categoria": "comida"
+  },
+  {
+    "id": 114,
+    "chiste": "¿Cuál es el colmo de un fotógrafo? Que su vida no tenga ningún enfoque.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 115,
+    "chiste": "¿Qué hace un cocodrilo cuando ve una mujer guapa? Se la queda viendo con ojos de lagarto.",
+    "categoria": "animales"
+  },
+  {
+    "id": 116,
+    "chiste": "¿Cómo se dice perro atropellado en chino? Chin-chuan-chan.",
+    "categoria": "idiomas"
+  },
+  {
+    "id": 117,
+    "chiste": "¿Qué le dijo la cucharita al café? Tu vida sin mí no tiene sentido... ¡solo vueltas!",
+    "categoria": "comida"
+  },
+  {
+    "id": 118,
+    "chiste": "¿Por qué la computadora fue al doctor? Porque tenía un virus.",
+    "categoria": "ciencia"
+  },
+  {
+    "id": 119,
+    "chiste": "¿Cuál es el colmo de un piloto? Que su vida no despegue.",
+    "categoria": "colmos"
+  },
+  {
+    "id": 120,
+    "chiste": "¿Qué le dijo la almohada a la cama? Estoy harta de que me pises la cara.",
+    "categoria": "objetos"
+  }
+]
